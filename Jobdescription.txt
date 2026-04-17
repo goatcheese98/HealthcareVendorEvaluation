@@ -1,0 +1,116 @@
+Job Description
+About Our Company
+
+Dr. Phoebe Tsang Pediatric Dentistry is a forward-thinking, specialty pediatric dental practice dedicated to delivering compassionate, evidence-based, and technologically advanced care. Led by Dr. Phoebe Tsang, who has over two decades of experience, our clinic integrates clinical excellence with innovation to enhance patient experiences and optimize healthcare delivery.
+
+Our practice is built on a Medical Concierge Model that emphasizes safety, trust, efficiency, and personalized care. As a modern and digitally driven clinic, we are committed to leveraging artificial intelligence and automation to streamline administrative workflows, improve compliance, and elevate the standard of pediatric dental care.
+
+We are seeking a motivated and forward-thinking summer student to help implement agentic AI solutions that will transform our administrative operations and support our long-term vision of building an AI-enabled healthcare practice.
+
+---
+
+About the Role
+
+As the Agentic AI & Healthcare Automation Intern, you will work directly with Dr. Tsang to research, design, and implement AI-driven solutions that enhance clinic efficiency and compliance. This role offers a unique opportunity to apply artificial intelligence in a real-world healthcare environment.
+
+You will evaluate emerging technologies, ensure compliance with healthcare privacy regulations, and integrate AI tools into existing platforms such as Google Workspace, Microsoft Office, and patient management software. This position is ideal for students interested in artificial intelligence, healthcare innovation, digital transformation, or health informatics.
+
+---
+
+Key Responsibilities
+
+- Research and evaluate agentic AI solutions to automate administrative workflows within a healthcare setting.
+- Investigate regulatory and ethical considerations, including HIPAA, PIPEDA, and PHIPA compliance for AI implementation.
+- Identify opportunities to streamline clinic operations using AI-powered tools and automation platforms.
+- Develop and propose AI-integrated workflows for scheduling, documentation, communication, and data management.
+- Assist in integrating AI tools with Google Workspace, Microsoft Office, and patient management software.
+- Analyze existing administrative processes and recommend efficiency improvements.
+- Create standard operating procedures (SOPs) and training manuals for AI-enabled workflows.
+- Evaluate AI vendors and technologies for security, scalability, and compliance.
+- Support pilot projects and monitor performance metrics and outcomes.
+- Prepare reports, presentations, and strategic recommendations for leadership.
+- Collaborate with clinical and administrative teams to ensure practical and ethical implementation.
+- Contribute to the development of an AI-driven digital transformation roadmap for the clinic.
+
+---
+
+Education and Experience
+
+- Currently enrolled in an undergraduate or graduate program in:
+- Business Analytics
+- Computer Science
+- Data Science
+- Health Informatics
+- Engineering
+- Information Systems
+- Digital Health or a related field
+- Previous internship, co-op, or research experience is considered an asset but not required.
+
+---
+
+Required Skills and Competencies
+
+Technical Skills
+
+- Familiarity with artificial intelligence, automation tools, or machine learning concepts.
+- Understanding of data privacy and regulatory frameworks such as HIPAA, PIPEDA, and PHIPA.
+- Experience with Microsoft Office and Google Workspace.
+- Knowledge of workflow automation tools such as Zapier, Make, or Microsoft Power Automate is an asset.
+- Basic understanding of programming or scripting (e.g., Python) is preferred.
+- Interest in integrating AI into healthcare or business operations.
+
+Professional Skills
+
+- Strong analytical and problem-solving abilities.
+- Excellent written and verbal communication skills.
+- Ability to translate complex technical concepts into practical solutions.
+- High level of professionalism and attention to detail.
+- Strong organizational and project management skills.
+- Ability to work independently and collaboratively.
+- Intellectual curiosity and a passion for innovation.
+
+---
+
+Why Join Our Company?
+
+This internship offers a rare opportunity to apply emerging AI technologies in a real-world healthcare environment.
+
+What You Will Gain:
+
+- Hands-on experience implementing agentic AI in a healthcare setting.
+- Direct mentorship from a clinician-scientist and healthcare leader.
+- Exposure to digital transformation in a specialty medical practice.
+- Experience navigating healthcare privacy and compliance regulations.
+- Opportunities to lead meaningful innovation projects with tangible impact.
+- Development of technical, analytical, and strategic skills.
+- A strong portfolio project demonstrating real-world AI implementation.
+- A letter of recommendation for outstanding performance.
+- Potential opportunities for future part-time or research collaboration.
+
+---
+
+Compensation and Benefits
+
+- Competitive hourly wage of $28–$32 per hour, commensurate with experience and qualifications.
+- Flexible hybrid work environment.
+- Mentorship and professional development opportunities.
+- Valuable experience applicable to careers in AI, healthcare, consulting, and digital innovation.
+
+---
+
+Work Location
+
+New Westminster / Vancouver, British Columbia, Canada.
+Hybrid work arrangements may be available depending on project requirements.
+
+---
+
+How to Apply
+
+Please submit the following:
+
+- Resume
+- Cover Letter
+- Portfolio or examples of relevant projects (if available)
+
+- A voice recording of self introduction and why you want to join the project 
